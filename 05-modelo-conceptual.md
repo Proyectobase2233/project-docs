@@ -1,25 +1,3 @@
 # Modelo Conceptual
 
-## Entidades principales
-- **CLIENTE**: quien pide
-- **DIRECCION**: dónde entregar
-- **CATEGORIA**: tipo de comida (entradas, platos fuertes, etc.)
-- **PLATO**: lo que se vende
-- **INSUMO**: ingredientes
-- **RECETA**: cuánto de cada insumo lleva un plato
-- **PROMOCION**: descuentos
-- **ESTADO_PEDIDO**: pasos del pedido
-- **REPARTIDOR**: quien lleva la comida
-- **METODO_PAGO**: cómo pagan
-- **PEDIDO**: la orden completa
-- **DETALLE_PEDIDO**: cada plato dentro del pedido
-- **PAGO**: el dinero
-- **RESENA**: qué opinó el cliente
-- **USUARIO** / **ROL**: quienes usan el sistema
-
-## Relaciones clave
-- Cliente tiene muchas direcciones
-- Pedido tiene muchos detalles
-- Plato usa muchos insumos (vía receta)
-- Pedido puede tener un repartidor y una promoción
-- Pedido genera un pago y opcionalmente una reseña
+<img width="1021" height="853" alt="WhatsApp Image 2026-05-21 at 4 18 33 PM" src="https://github.com/user-attachments/assets/36482632-d1f8-4a0b-a35d-5c60d3b4872b" />
